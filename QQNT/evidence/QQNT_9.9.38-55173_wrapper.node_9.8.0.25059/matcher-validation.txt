@@ -1,0 +1,8 @@
+Feature 0: unique match 0x27dec24, length 43 (group, 48 8B 95 ... 0F 87 ... 48 8D 35 ... 6A 5C 5A 48 89 F1)
+Feature 1: unique match 0x27db6fc, length 55 (c2c, 48 8B 85 ... 48 3B 85 ... 0F 84 ... 6A 06 5A FF 90 28 01 00 00 84 C0 0F 84 ...)
+Group branch at file offset 0x27dec3c / VA 0x1827df83c: 0f 87 3c 01 00 00 (ja 0x1827df97e) -> 90 90 90 90 90 90 (6x nop)
+C2C branch at file offset 0x27db70a / VA 0x1827dc30a: 0f 84 e1 00 00 00 (je 0x1827dc3f1) -> 90 e9 e1 00 00 00 (nop; jmp 0x1827dc3f1)
+Original SHA256: 6f6e0dbde60ed2d1e11fe3bed9520e197b8ce074b8c8087d2fd3deb45f85e47a
+Candidate SHA256: 55f5aaab9ce42b0faf530a2f6cb0762988ebc1b23ff1b1000836b0745620c7c2
+PASS: wildcard features each match exactly once, two blocks, eight changed bytes, patched bytes decode as expected; target file not written
+Method: Python (pefile + capstone 5.0.7) on Linux; the C# project matcher was not run on this machine. See hidden_files/verify_qq938.py for the verification script.

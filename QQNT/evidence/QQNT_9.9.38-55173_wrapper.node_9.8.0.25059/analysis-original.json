@@ -1,0 +1,1439 @@
+{
+  "qq_version": "9.9.38-55173",
+  "wrapper_file_version": "9.8.0.25059",
+  "target": "/home/hatch/workspace/goals/course-software-decompilation-and-patching/files/qqnt/extracted-9.9.38/Files/versions/9.9.38-55173/resources/app/wrapper.node",
+  "sha256": "6f6e0dbde60ed2d1e11fe3bed9520e197b8ce074b8c8087d2fd3deb45f85e47a",
+  "bytes": 118906920,
+  "machine": "0x8664",
+  "image_base": "0x180000000",
+  "sections": [
+    {
+      "name": ".text",
+      "rva": "0x1000",
+      "virtual_size": 67984358,
+      "raw_offset": "0x400",
+      "raw_size": 67984384
+    },
+    {
+      "name": ".rdata",
+      "rva": "0x40d7000",
+      "virtual_size": 31566232,
+      "raw_offset": "0x40d6000",
+      "raw_size": 31566336
+    },
+    {
+      "name": ".data",
+      "rva": "0x5ef2000",
+      "virtual_size": 19019508,
+      "raw_offset": "0x5ef0a00",
+      "raw_size": 12295168
+    },
+    {
+      "name": ".pdata",
+      "rva": "0x7116000",
+      "virtual_size": 6511596,
+      "raw_offset": "0x6aaa600",
+      "raw_size": 6511616
+    },
+    {
+      "name": ".QMGuid",
+      "rva": "0x774c000",
+      "virtual_size": 32,
+      "raw_offset": "0x70e0200",
+      "raw_size": 512
+    },
+    {
+      "name": ".fptable",
+      "rva": "0x774d000",
+      "virtual_size": 256,
+      "raw_offset": "0x70e0400",
+      "raw_size": 512
+    },
+    {
+      "name": ".retplne",
+      "rva": "0x774e000",
+      "virtual_size": 60,
+      "raw_offset": "0x70e0600",
+      "raw_size": 512
+    },
+    {
+      "name": ".tls",
+      "rva": "0x774f000",
+      "virtual_size": 3521,
+      "raw_offset": "0x70e0800",
+      "raw_size": 3584
+    },
+    {
+      "name": "_RDATA",
+      "rva": "0x7750000",
+      "virtual_size": 500,
+      "raw_offset": "0x70e1600",
+      "raw_size": 512
+    },
+    {
+      "name": "malloc_h",
+      "rva": "0x7751000",
+      "virtual_size": 301,
+      "raw_offset": "0x70e1800",
+      "raw_size": 512
+    },
+    {
+      "name": ".rsrc",
+      "rva": "0x7752000",
+      "virtual_size": 1164,
+      "raw_offset": "0x70e1a00",
+      "raw_size": 1536
+    },
+    {
+      "name": ".reloc",
+      "rva": "0x7753000",
+      "virtual_size": 529780,
+      "raw_offset": "0x70e2000",
+      "raw_size": 529920
+    }
+  ],
+  "pdata_entries": 542633,
+  "strings": [
+    {
+      "keyword": "[Msg] on grp recall",
+      "file_offset": "0x489caed",
+      "va": "0x18489daed",
+      "text": "[Msg] on grp recall nfy ! frm:{} to:{}, pr:{} seq:{} rd:{} t:{} op_uid:{} op_t:{} is_off:{} trl_flag:{} is_andr_silence:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0027",
+          "instruction": "lea rax, [rip + 0x20bdabf]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "[Msg] on c2c recall",
+      "file_offset": "0x489cbc7",
+      "va": "0x18489dbc7",
+      "text": "[Msg] on c2c recall nfy! frm:{} to:{}, p:{} seq:{} c_seq:{} rd:{} t:{} m_uid:{} is_off:{} trl_flag:{}  is_andr_silence:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dc99c",
+          "instruction": "lea rax, [rip + 0x20c1224]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        }
+      ]
+    },
+    {
+      "keyword": "msg_recall_worker.cc",
+      "file_offset": "0x4ac7c51",
+      "va": "0x184ac8c51",
+      "text": "..\\modules\\im_core\\msg\\recall\\msg_recall_worker.cc",
+      "lea_xrefs": [
+        {
+          "va": "0x1827db299",
+          "instruction": "lea rdi, [rip + 0x22ed9b1]",
+          "pdata_start": "0x1827db1de",
+          "pdata_end": "0x1827db4a6"
+        },
+        {
+          "va": "0x1827dbae0",
+          "instruction": "lea r14, [rip + 0x22ed16a]",
+          "pdata_start": "0x1827dba46",
+          "pdata_end": "0x1827dbce5"
+        },
+        {
+          "va": "0x1827dbb95",
+          "instruction": "lea rdi, [rip + 0x22ed0b5]",
+          "pdata_start": "0x1827dba46",
+          "pdata_end": "0x1827dbce5"
+        },
+        {
+          "va": "0x1827dbfb7",
+          "instruction": "lea rdi, [rip + 0x22ecc93]",
+          "pdata_start": "0x1827dbe4e",
+          "pdata_end": "0x1827dc0d9"
+        },
+        {
+          "va": "0x1827dc063",
+          "instruction": "lea r14, [rip + 0x22ecbe7]",
+          "pdata_start": "0x1827dbe4e",
+          "pdata_end": "0x1827dc0d9"
+        },
+        {
+          "va": "0x1827dc356",
+          "instruction": "lea rsi, [rip + 0x22ec8f4]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc3a5",
+          "instruction": "lea rsi, [rip + 0x22ec8a5]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc3f1",
+          "instruction": "lea rsi, [rip + 0x22ec859]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc7cc",
+          "instruction": "lea rsi, [rip + 0x22ec47e]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc92b",
+          "instruction": "lea rcx, [rip + 0x22ec31f]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc941",
+          "instruction": "lea rax, [rip + 0x22ec309]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dcf64",
+          "instruction": "lea rdi, [rip + 0x22ebce6]",
+          "pdata_start": "0x1827dcdee",
+          "pdata_end": "0x1827dd026"
+        },
+        {
+          "va": "0x1827dd357",
+          "instruction": "lea rsi, [rip + 0x22eb8f3]",
+          "pdata_start": "0x1827dd2d4",
+          "pdata_end": "0x1827dd3cd"
+        },
+        {
+          "va": "0x1827dd450",
+          "instruction": "lea rdi, [rip + 0x22eb7fa]",
+          "pdata_start": "0x1827dd412",
+          "pdata_end": "0x1827dd553"
+        },
+        {
+          "va": "0x1827dd507",
+          "instruction": "lea r8, [rip + 0x22eb743]",
+          "pdata_start": "0x1827dd412",
+          "pdata_end": "0x1827dd553"
+        },
+        {
+          "va": "0x1827dd974",
+          "instruction": "lea rsi, [rip + 0x22eb2d6]",
+          "pdata_start": "0x1827dd8e0",
+          "pdata_end": "0x1827ddaad"
+        },
+        {
+          "va": "0x1827dda2c",
+          "instruction": "lea rsi, [rip + 0x22eb21e]",
+          "pdata_start": "0x1827dd8e0",
+          "pdata_end": "0x1827ddaad"
+        },
+        {
+          "va": "0x1827ddd3b",
+          "instruction": "lea r14, [rip + 0x22eaf0f]",
+          "pdata_start": "0x1827ddca4",
+          "pdata_end": "0x1827dddd4"
+        },
+        {
+          "va": "0x1827ddf65",
+          "instruction": "lea rcx, [rip + 0x22eace5]",
+          "pdata_start": "0x1827ddeba",
+          "pdata_end": "0x1827de21f"
+        },
+        {
+          "va": "0x1827ddf7b",
+          "instruction": "lea rax, [rip + 0x22eaccf]",
+          "pdata_start": "0x1827ddeba",
+          "pdata_end": "0x1827de21f"
+        },
+        {
+          "va": "0x1827de4dc",
+          "instruction": "lea r8, [rip + 0x22ea76e]",
+          "pdata_start": "0x1827de424",
+          "pdata_end": "0x1827de52c"
+        },
+        {
+          "va": "0x1827de653",
+          "instruction": "lea rbx, [rip + 0x22ea5f7]",
+          "pdata_start": "0x1827de616",
+          "pdata_end": "0x1827de6e3"
+        },
+        {
+          "va": "0x1827de83f",
+          "instruction": "lea rdi, [rip + 0x22ea40b]",
+          "pdata_start": "0x1827de77c",
+          "pdata_end": "0x1827dea5a"
+        },
+        {
+          "va": "0x1827ded83",
+          "instruction": "lea rdi, [rip + 0x22e9ec7]",
+          "pdata_start": "0x1827dec5c",
+          "pdata_end": "0x1827dee65"
+        },
+        {
+          "va": "0x1827df00a",
+          "instruction": "lea r14, [rip + 0x22e9c40]",
+          "pdata_start": "0x1827def6a",
+          "pdata_end": "0x1827df2b8"
+        },
+        {
+          "va": "0x1827df0c2",
+          "instruction": "lea rdi, [rip + 0x22e9b88]",
+          "pdata_start": "0x1827def6a",
+          "pdata_end": "0x1827df2b8"
+        },
+        {
+          "va": "0x1827df557",
+          "instruction": "lea rcx, [rip + 0x22e96f3]",
+          "pdata_start": "0x1827df474",
+          "pdata_end": "0x1827df68a"
+        },
+        {
+          "va": "0x1827df56d",
+          "instruction": "lea rax, [rip + 0x22e96dd]",
+          "pdata_start": "0x1827df474",
+          "pdata_end": "0x1827df68a"
+        },
+        {
+          "va": "0x1827df60d",
+          "instruction": "lea rdi, [rip + 0x22e963d]",
+          "pdata_start": "0x1827df474",
+          "pdata_end": "0x1827df68a"
+        },
+        {
+          "va": "0x1827df842",
+          "instruction": "lea rsi, [rip + 0x22e9408]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827df891",
+          "instruction": "lea rsi, [rip + 0x22e93b9]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827df8e0",
+          "instruction": "lea rsi, [rip + 0x22e936a]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827df92f",
+          "instruction": "lea rsi, [rip + 0x22e931b]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfba3",
+          "instruction": "lea rsi, [rip + 0x22e90a7]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfbf2",
+          "instruction": "lea rsi, [rip + 0x22e9058]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfc46",
+          "instruction": "lea rsi, [rip + 0x22e9004]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfc95",
+          "instruction": "lea rsi, [rip + 0x22e8fb5]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfce4",
+          "instruction": "lea rsi, [rip + 0x22e8f66]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfd33",
+          "instruction": "lea rsi, [rip + 0x22e8f17]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dffb9",
+          "instruction": "lea rcx, [rip + 0x22e8c91]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dffcf",
+          "instruction": "lea rax, [rip + 0x22e8c7b]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827e08af",
+          "instruction": "lea rdi, [rip + 0x22e839b]",
+          "pdata_start": "0x1827e0894",
+          "pdata_end": "0x1827e096b"
+        },
+        {
+          "va": "0x1827e0b74",
+          "instruction": "lea rsi, [rip + 0x22e80d6]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0bc3",
+          "instruction": "lea rsi, [rip + 0x22e8087]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0c0d",
+          "instruction": "lea rsi, [rip + 0x22e803d]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0c57",
+          "instruction": "lea rsi, [rip + 0x22e7ff3]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0c9e",
+          "instruction": "lea rsi, [rip + 0x22e7fac]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0cf7",
+          "instruction": "lea rsi, [rip + 0x22e7f53]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0d46",
+          "instruction": "lea rsi, [rip + 0x22e7f04]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0ecf",
+          "instruction": "lea rsi, [rip + 0x22e7d7b]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0f1e",
+          "instruction": "lea rsi, [rip + 0x22e7d2c]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0f6a",
+          "instruction": "lea rsi, [rip + 0x22e7ce0]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e124b",
+          "instruction": "lea r15, [rip + 0x22e79ff]",
+          "pdata_start": "0x1827e11dc",
+          "pdata_end": "0x1827e147e"
+        },
+        {
+          "va": "0x1827e1b14",
+          "instruction": "lea r8, [rip + 0x22e7136]",
+          "pdata_start": "0x1827e19ce",
+          "pdata_end": "0x1827e1b7c"
+        },
+        {
+          "va": "0x1827e1db7",
+          "instruction": "lea r15, [rip + 0x22e6e93]",
+          "pdata_start": "0x1827e1d28",
+          "pdata_end": "0x1827e1f90"
+        },
+        {
+          "va": "0x1827e1eb4",
+          "instruction": "lea rsi, [rip + 0x22e6d96]",
+          "pdata_start": "0x1827e1d28",
+          "pdata_end": "0x1827e1f90"
+        },
+        {
+          "va": "0x1827e2162",
+          "instruction": "lea r15, [rip + 0x22e6ae8]",
+          "pdata_start": "0x1827e212e",
+          "pdata_end": "0x1827e2225"
+        },
+        {
+          "va": "0x1827e2273",
+          "instruction": "lea rdi, [rip + 0x22e69d7]",
+          "pdata_start": "0x1827e2256",
+          "pdata_end": "0x1827e235e"
+        },
+        {
+          "va": "0x1827e2cea",
+          "instruction": "lea rsi, [rip + 0x22e5f60]",
+          "pdata_start": "0x1827e2c83",
+          "pdata_end": "0x1827e2d3a"
+        },
+        {
+          "va": "0x1827e3389",
+          "instruction": "lea r15, [rip + 0x22e58c1]",
+          "pdata_start": "0x1827e332c",
+          "pdata_end": "0x1827e3490"
+        },
+        {
+          "va": "0x1827e3429",
+          "instruction": "lea rsi, [rip + 0x22e5821]",
+          "pdata_start": "0x1827e332c",
+          "pdata_end": "0x1827e3490"
+        },
+        {
+          "va": "0x1827e40b6",
+          "instruction": "lea rsi, [rip + 0x22e4b94]",
+          "pdata_start": "0x1827e403c",
+          "pdata_end": "0x1827e4129"
+        },
+        {
+          "va": "0x1827e550d",
+          "instruction": "lea r15, [rip + 0x22e373d]",
+          "pdata_start": "0x1827e54b0",
+          "pdata_end": "0x1827e5618"
+        },
+        {
+          "va": "0x1827e55af",
+          "instruction": "lea rsi, [rip + 0x22e369b]",
+          "pdata_start": "0x1827e54b0",
+          "pdata_end": "0x1827e5618"
+        },
+        {
+          "va": "0x1827e5cc9",
+          "instruction": "lea r15, [rip + 0x22e2f81]",
+          "pdata_start": "0x1827e5b44",
+          "pdata_end": "0x1827e5fce"
+        },
+        {
+          "va": "0x1827e5d7d",
+          "instruction": "lea rsi, [rip + 0x22e2ecd]",
+          "pdata_start": "0x1827e5b44",
+          "pdata_end": "0x1827e5fce"
+        },
+        {
+          "va": "0x1827e5dcf",
+          "instruction": "lea r14, [rip + 0x22e2e7b]",
+          "pdata_start": "0x1827e5b44",
+          "pdata_end": "0x1827e5fce"
+        },
+        {
+          "va": "0x1827e5e70",
+          "instruction": "lea rsi, [rip + 0x22e2dda]",
+          "pdata_start": "0x1827e5b44",
+          "pdata_end": "0x1827e5fce"
+        },
+        {
+          "va": "0x1827e62f2",
+          "instruction": "lea rsi, [rip + 0x22e2958]",
+          "pdata_start": "0x1827e62ea",
+          "pdata_end": "0x1827e634c"
+        },
+        {
+          "va": "0x1827e63dc",
+          "instruction": "lea rsi, [rip + 0x22e286e]",
+          "pdata_start": "0x1827e63d4",
+          "pdata_end": "0x1827e6436"
+        }
+      ]
+    },
+    {
+      "keyword": "HandleRecallSysMsg",
+      "file_offset": "0x49fae37",
+      "va": "0x1849fbe37",
+      "text": "HandleRecallSysMsg",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dc37f",
+          "instruction": "lea rax, [rip + 0x221fab1]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc3ce",
+          "instruction": "lea rax, [rip + 0x221fa62]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc41a",
+          "instruction": "lea rax, [rip + 0x221fa16]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc7f5",
+          "instruction": "lea rax, [rip + 0x221f63b]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc8ac",
+          "instruction": "lea r9, [rip + 0x221f584]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827dc9a8",
+          "instruction": "lea rax, [rip + 0x221f488]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        },
+        {
+          "va": "0x1827df86b",
+          "instruction": "lea rax, [rip + 0x221c5c5]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827df8ba",
+          "instruction": "lea rax, [rip + 0x221c576]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827df909",
+          "instruction": "lea rax, [rip + 0x221c527]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827df958",
+          "instruction": "lea rax, [rip + 0x221c4d8]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfbcc",
+          "instruction": "lea rax, [rip + 0x221c264]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfc20",
+          "instruction": "lea rax, [rip + 0x221c210]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfc6f",
+          "instruction": "lea rax, [rip + 0x221c1c1]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfcbe",
+          "instruction": "lea rax, [rip + 0x221c172]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfd0d",
+          "instruction": "lea rax, [rip + 0x221c123]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827dfd5c",
+          "instruction": "lea rax, [rip + 0x221c0d4]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827e0033",
+          "instruction": "lea rax, [rip + 0x221bdfd]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        },
+        {
+          "va": "0x1827e0b9d",
+          "instruction": "lea rax, [rip + 0x221b293]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0bec",
+          "instruction": "lea rax, [rip + 0x221b244]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0c36",
+          "instruction": "lea rax, [rip + 0x221b1fa]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0c80",
+          "instruction": "lea rax, [rip + 0x221b1b0]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0cc7",
+          "instruction": "lea rax, [rip + 0x221b169]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0d20",
+          "instruction": "lea rax, [rip + 0x221b110]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0d6f",
+          "instruction": "lea rax, [rip + 0x221b0c1]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0ef8",
+          "instruction": "lea rax, [rip + 0x221af38]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0f47",
+          "instruction": "lea rax, [rip + 0x221aee9]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        },
+        {
+          "va": "0x1827e0f93",
+          "instruction": "lea rax, [rip + 0x221ae9d]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "HandleRecallMsgNotify",
+      "file_offset": "0x48f542a",
+      "va": "0x1848f642a",
+      "text": "DoDelayHandleRecallMsgNotify",
+      "lea_xrefs": [
+        {
+          "va": "0x1815b52c7",
+          "instruction": "lea rdx, [rip + 0x334115c]",
+          "pdata_start": "0x1815b519a",
+          "pdata_end": "0x1815b533b"
+        }
+      ]
+    },
+    {
+      "keyword": "HandleRecallMsgNotify",
+      "file_offset": "0x48f5447",
+      "va": "0x1848f6447",
+      "text": "OnDelayHandleRecallMsgNotify",
+      "lea_xrefs": [
+        {
+          "va": "0x1815b5571",
+          "instruction": "lea rax, [rip + 0x3340ecf]",
+          "pdata_start": "0x1815b54d4",
+          "pdata_end": "0x1815b57cf"
+        }
+      ]
+    },
+    {
+      "keyword": "HandleRecallMsgNotify",
+      "file_offset": "0x6352c30",
+      "va": "0x186354230",
+      "text": ".?AV?$__func@V<lambda_14>@?0??OnDelayHandleRecallMsgNotify@MsgRecallMgr@im_core@nt@@IEAAXAEBUMsgRecallNotifyInfo@45@@Z@V?$allocator@V<lambda_14>@?0??OnDelayHandleRecallMsgNotify@MsgRecallMgr@im_core@nt@@IEAAXAEBUMsgRecallNotifyInfo@45@@Z@@__qq@std@@$$A6AXAEBV?$basic_string@DU?$char_traits@D@__qq@std@@V?$allocator@D@23@@89@W4ChatType@45@_KV?$list@V?$shared_ptr@VMsgRecord@im_core@nt@@@__qq@std@@V?$allocator@V?$shared_ptr@VMsgRecord@im_core@nt@@@__qq@std@@@23@@89@@Z@__function@__qq@std@@",
+      "lea_xrefs": []
+    },
+    {
+      "keyword": "HandleRecallMsgNotify",
+      "file_offset": "0x6352e30",
+      "va": "0x186354430",
+      "text": ".?AV<lambda_14>@?0??OnDelayHandleRecallMsgNotify@MsgRecallMgr@im_core@nt@@IEAAXAEBUMsgRecallNotifyInfo@34@@Z@",
+      "lea_xrefs": []
+    },
+    {
+      "keyword": "HandleRecallMsgNotify",
+      "file_offset": "0x66706b0",
+      "va": "0x186671cb0",
+      "text": ".?AV?$__func@V<lambda_3>@?0??HandleRecallMsgNotifyFromQQ@C2CMsgRecallWorker@im_core@nt@@IEAAXAEBUMsgRecallNotifyInfo@45@@Z@V?$allocator@V<lambda_3>@?0??HandleRecallMsgNotifyFromQQ@C2CMsgRecallWorker@im_core@nt@@IEAAXAEBUMsgRecallNotifyInfo@45@@Z@@__qq@std@@$$A6AXHV?$vector@V?$shared_ptr@VMsgRecord@im_core@nt@@@__qq@std@@V?$allocator@V?$shared_ptr@VMsgRecord@im_core@nt@@@__qq@std@@@23@@89@@Z@__function@__qq@std@@",
+      "lea_xrefs": []
+    },
+    {
+      "keyword": "HandleRecallMsgNotify",
+      "file_offset": "0x6670860",
+      "va": "0x186671e60",
+      "text": ".?AV<lambda_3>@?0??HandleRecallMsgNotifyFromQQ@C2CMsgRecallWorker@im_core@nt@@IEAAXAEBUMsgRecallNotifyInfo@34@@Z@",
+      "lea_xrefs": []
+    },
+    {
+      "keyword": "FillRecallInfoToMsgNotifyInAndrSilence",
+      "file_offset": "0x4a29a53",
+      "va": "0x184a2aa53",
+      "text": "FillRecallInfoToMsgNotifyInAndrSilence",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dcfd2",
+          "instruction": "lea rax, [rip + 0x224da7a]",
+          "pdata_start": "0x1827dcdee",
+          "pdata_end": "0x1827dd026"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x4879763",
+      "va": "0x18487a763",
+      "text": "on recall group msgs failed! result:{}, err_msg:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e5533",
+          "instruction": "lea rax, [rip + 0x2095229]",
+          "pdata_start": "0x1827e54b0",
+          "pdata_end": "0x1827e5618"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x4879bb2",
+      "va": "0x18487abb2",
+      "text": "on recall group msg failed! msg_seq:{} reply_code:{}, err_msg:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827df59b",
+          "instruction": "lea rax, [rip + 0x209b610]",
+          "pdata_start": "0x1827df474",
+          "pdata_end": "0x1827df68a"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x4879ca3",
+      "va": "0x18487aca3",
+      "text": "on recall group msgs failed! reply_code:{}, err_msg:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827df030",
+          "instruction": "lea rax, [rip + 0x209bc6c]",
+          "pdata_start": "0x1827def6a",
+          "pdata_end": "0x1827df2b8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x4890a43",
+      "va": "0x184891a43",
+      "text": "on recall group sys msg! no Prompt_MsgRecallReminder op_type:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dfc14",
+          "instruction": "lea rax, [rip + 0x20b1e28]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x48de478",
+      "va": "0x1848df478",
+      "text": "on recall group msgs failed! decode err. resp_buf size: {}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827df0e4",
+          "instruction": "lea rax, [rip + 0x210038d]",
+          "pdata_start": "0x1827def6a",
+          "pdata_end": "0x1827df2b8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x48f7300",
+      "va": "0x1848f8300",
+      "text": "on recall group sys msg! hasn't msg_common::Msg::kBody",
+      "lea_xrefs": [
+        {
+          "va": "0x1827df8ae",
+          "instruction": "lea rax, [rip + 0x2118a4b]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x48f7337",
+      "va": "0x1848f8337",
+      "text": "on recall group PaiYiPai sys msg! hasn't msg_common::Msg::kBody",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0cbb",
+          "instruction": "lea rax, [rip + 0x2117675]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x490f246",
+      "va": "0x184910246",
+      "text": "on recall group sys msg! hasn't im_msg_body::MsgBody::kBytesMsgContent",
+      "lea_xrefs": [
+        {
+          "va": "0x1827df94c",
+          "instruction": "lea rax, [rip + 0x21308f3]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x490f28d",
+      "va": "0x18491028d",
+      "text": "on recall group PaiYiPai sys msg! hasn't im_msg_body::MsgBody::kBytesMsgContent",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0d63",
+          "instruction": "lea rax, [rip + 0x212f523]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x496bdc4",
+      "va": "0x18496cdc4",
+      "text": "on recall group sys msg! no msg_infos",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dfd01",
+          "instruction": "lea rax, [rip + 0x218d0bc]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x4982c3f",
+      "va": "0x184983c3f",
+      "text": "on recall group sys msg! im_msg_body::MsgBody::kBytesMsgContent is error",
+      "lea_xrefs": [
+        {
+          "va": "0x1827df85f",
+          "instruction": "lea rax, [rip + 0x21a43d9]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x4982c88",
+      "va": "0x184983c88",
+      "text": "on recall group PaiYiPai sys msg! im_msg_body::MsgBody::kBytesMsgContent is error",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0b91",
+          "instruction": "lea rax, [rip + 0x21a30f0]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49c382a",
+      "va": "0x1849c482a",
+      "text": "on recall group sys msg! no any msg info",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dfd50",
+          "instruction": "lea rax, [rip + 0x21e4ad3]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49c387a",
+      "va": "0x1849c487a",
+      "text": "on recall group msg failed! no msg info",
+      "lea_xrefs": [
+        {
+          "va": "0x1827df62e",
+          "instruction": "lea rax, [rip + 0x21e5245]",
+          "pdata_start": "0x1827df474",
+          "pdata_end": "0x1827df68a"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49e1e42",
+      "va": "0x1849e2e42",
+      "text": "on recall group PaiYiPai sys msg! sys_msg is null",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0c2a",
+          "instruction": "lea rax, [rip + 0x2202211]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49e5391",
+      "va": "0x1849e6391",
+      "text": "on recall group sys msg! msg_common::Msg::kBody = null",
+      "lea_xrefs": [
+        {
+          "va": "0x1827df8fd",
+          "instruction": "lea rax, [rip + 0x2206a8d]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49e53c8",
+      "va": "0x1849e63c8",
+      "text": "on recall group PaiYiPai sys msg! msg_common::Msg::kBody = null",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0d14",
+          "instruction": "lea rax, [rip + 0x22056ad]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49e556c",
+      "va": "0x1849e656c",
+      "text": "on recall group PaiYiPai sys msg! NotifyMsgBody::kRevertGrayTipsMsgTraceless = null",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0f3b",
+          "instruction": "lea rax, [rip + 0x220562a]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49e56f3",
+      "va": "0x1849e66f3",
+      "text": "on recall group sys msg! NotifyMsgBody::opt_msg_recall = null",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dfcb2",
+          "instruction": "lea rax, [rip + 0x2206a3a]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49e70a5",
+      "va": "0x1849e80a5",
+      "text": "on recall group sys msg! decode kBytesMsgContent fail",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dfbc0",
+          "instruction": "lea rax, [rip + 0x22084de]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x49e70db",
+      "va": "0x1849e80db",
+      "text": "on recall group PaiYiPai sys msg! decode kBytesMsgContent fail",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0eec",
+          "instruction": "lea rax, [rip + 0x22071e8]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x4b1bf41",
+      "va": "0x184b1cf41",
+      "text": "on recall group sys msg! group code is 0",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dfc63",
+          "instruction": "lea rax, [rip + 0x233d2d7]",
+          "pdata_start": "0x1827df76a",
+          "pdata_end": "0x1827e014c"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall group",
+      "file_offset": "0x4b2d8d9",
+      "va": "0x184b2e8d9",
+      "text": "on recall group PaiYiPai sys msg! group code is 0.",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0f87",
+          "instruction": "lea rax, [rip + 0x234d94b]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x4878cf3",
+      "va": "0x184879cf3",
+      "text": "on recall c2c file result:{}, err_msg:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x182921747",
+          "instruction": "lea rax, [rip + 0x1f585a5]",
+          "pdata_start": "0x1829216ca",
+          "pdata_end": "0x1829217ca"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x4879796",
+      "va": "0x18487a796",
+      "text": "on recall c2c msgs failed! result:{}, err_msg:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e33af",
+          "instruction": "lea rax, [rip + 0x20973e0]",
+          "pdata_start": "0x1827e332c",
+          "pdata_end": "0x1827e3490"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x4879bf3",
+      "va": "0x18487abf3",
+      "text": "on recall c2c msg failed! msg_seq:{} reply_code:{}, err_msg:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dbff8",
+          "instruction": "lea rax, [rip + 0x209ebf4]",
+          "pdata_start": "0x1827dbe4e",
+          "pdata_end": "0x1827dc0d9"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x4879cda",
+      "va": "0x18487acda",
+      "text": "on recall c2c msgs failed! reply_code:{}, err_msg:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dbb06",
+          "instruction": "lea rax, [rip + 0x209f1cd]",
+          "pdata_start": "0x1827dba46",
+          "pdata_end": "0x1827dbce5"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x48de4b3",
+      "va": "0x1848df4b3",
+      "text": "on recall c2c msgs failed! decode err. resp_buf size: {}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dbbb7",
+          "instruction": "lea rax, [rip + 0x21038f5]",
+          "pdata_start": "0x1827dba46",
+          "pdata_end": "0x1827dbce5"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x48ee22f",
+      "va": "0x1848ef22f",
+      "text": "[Msg] on recall c2c sys msg! but peer_uid is empty",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dc7e9",
+          "instruction": "lea rax, [rip + 0x2112a3f]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x490e854",
+      "va": "0x18490f854",
+      "text": "on recall c2c PaiYiPai sys msg! no content",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0be0",
+          "instruction": "lea rax, [rip + 0x212ec6d]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x490e87f",
+      "va": "0x18490f87f",
+      "text": "on recall c2c sys msg! no content",
+      "lea_xrefs": [
+        {
+          "va": "0x1815b27cc",
+          "instruction": "lea rax, [rip + 0x335d0ac]",
+          "pdata_start": "0x1815b2640",
+          "pdata_end": "0x1815b283c"
+        },
+        {
+          "va": "0x1827dc373",
+          "instruction": "lea rax, [rip + 0x2133505]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x496bf03",
+      "va": "0x18496cf03",
+      "text": "on recall c2c PaiYiPai sys msg! no msg infos",
+      "lea_xrefs": [
+        {
+          "va": "0x1827e0c74",
+          "instruction": "lea rax, [rip + 0x218c288]",
+          "pdata_start": "0x1827e09d2",
+          "pdata_end": "0x1827e0ff8"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x496bf30",
+      "va": "0x18496cf30",
+      "text": "on recall c2c sys msg! no msg infos",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dc3c2",
+          "instruction": "lea rax, [rip + 0x2190b67]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x49c3853",
+      "va": "0x1849c4853",
+      "text": "on recall c2c sys msg! no any msg info",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dc40e",
+          "instruction": "lea rax, [rip + 0x21e843e]",
+          "pdata_start": "0x1827dc272",
+          "pdata_end": "0x1827dca2b"
+        }
+      ]
+    },
+    {
+      "keyword": "on recall c2c",
+      "file_offset": "0x49c38a2",
+      "va": "0x1849c48a2",
+      "text": "on recall c2c msg failed! no msg info",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dc084",
+          "instruction": "lea rax, [rip + 0x21e8817]",
+          "pdata_start": "0x1827dbe4e",
+          "pdata_end": "0x1827dc0d9"
+        }
+      ]
+    },
+    {
+      "keyword": "fill recall info:",
+      "file_offset": "0x485a5cb",
+      "va": "0x18485b5cb",
+      "text": "fill recall info: recall:{} peer_uid:{} peer_uin:{} chat_type:{} sender_uid:{} seq:{} random:{} time:{} c_seq:{} traceless:{}",
+      "lea_xrefs": [
+        {
+          "va": "0x1827dcfc6",
+          "instruction": "lea rax, [rip + 0x207e5fe]",
+          "pdata_start": "0x1827dcdee",
+          "pdata_end": "0x1827dd026"
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "va": "0x1815b2640",
+      "end": "0x1815b283c",
+      "file_offset": "0x15b1a40",
+      "size": 508,
+      "decoded_bytes": 508,
+      "instruction_count": 145,
+      "asm_file": "function_1815B2640.asm"
+    },
+    {
+      "va": "0x1815b519a",
+      "end": "0x1815b533b",
+      "file_offset": "0x15b459a",
+      "size": 417,
+      "decoded_bytes": 417,
+      "instruction_count": 86,
+      "asm_file": "function_1815B519A.asm"
+    },
+    {
+      "va": "0x1815b54d4",
+      "end": "0x1815b57cf",
+      "file_offset": "0x15b48d4",
+      "size": 763,
+      "decoded_bytes": 763,
+      "instruction_count": 180,
+      "asm_file": "function_1815B54D4.asm"
+    },
+    {
+      "va": "0x1827dba46",
+      "end": "0x1827dbce5",
+      "file_offset": "0x27dae46",
+      "size": 671,
+      "decoded_bytes": 671,
+      "instruction_count": 158,
+      "asm_file": "function_1827DBA46.asm"
+    },
+    {
+      "va": "0x1827dbe4e",
+      "end": "0x1827dc0d9",
+      "file_offset": "0x27db24e",
+      "size": 651,
+      "decoded_bytes": 651,
+      "instruction_count": 184,
+      "asm_file": "function_1827DBE4E.asm"
+    },
+    {
+      "va": "0x1827dc272",
+      "end": "0x1827dca2b",
+      "file_offset": "0x27db672",
+      "size": 1977,
+      "decoded_bytes": 1977,
+      "instruction_count": 432,
+      "asm_file": "function_1827DC272.asm"
+    },
+    {
+      "va": "0x1827dcdee",
+      "end": "0x1827dd026",
+      "file_offset": "0x27dc1ee",
+      "size": 568,
+      "decoded_bytes": 568,
+      "instruction_count": 135,
+      "asm_file": "function_1827DCDEE.asm"
+    },
+    {
+      "va": "0x1827def6a",
+      "end": "0x1827df2b8",
+      "file_offset": "0x27de36a",
+      "size": 846,
+      "decoded_bytes": 846,
+      "instruction_count": 194,
+      "asm_file": "function_1827DEF6A.asm"
+    },
+    {
+      "va": "0x1827df474",
+      "end": "0x1827df68a",
+      "file_offset": "0x27de874",
+      "size": 534,
+      "decoded_bytes": 534,
+      "instruction_count": 143,
+      "asm_file": "function_1827DF474.asm"
+    },
+    {
+      "va": "0x1827df76a",
+      "end": "0x1827e014c",
+      "file_offset": "0x27deb6a",
+      "size": 2530,
+      "decoded_bytes": 2530,
+      "instruction_count": 566,
+      "asm_file": "function_1827DF76A.asm"
+    },
+    {
+      "va": "0x1827e09d2",
+      "end": "0x1827e0ff8",
+      "file_offset": "0x27dfdd2",
+      "size": 1574,
+      "decoded_bytes": 1574,
+      "instruction_count": 398,
+      "asm_file": "function_1827E09D2.asm"
+    },
+    {
+      "va": "0x1827e332c",
+      "end": "0x1827e3490",
+      "file_offset": "0x27e272c",
+      "size": 356,
+      "decoded_bytes": 356,
+      "instruction_count": 97,
+      "asm_file": "function_1827E332C.asm"
+    },
+    {
+      "va": "0x1827e54b0",
+      "end": "0x1827e5618",
+      "file_offset": "0x27e48b0",
+      "size": 360,
+      "decoded_bytes": 360,
+      "instruction_count": 95,
+      "asm_file": "function_1827E54B0.asm"
+    },
+    {
+      "va": "0x1829216ca",
+      "end": "0x1829217ca",
+      "file_offset": "0x2920aca",
+      "size": 256,
+      "decoded_bytes": 256,
+      "instruction_count": 71,
+      "asm_file": "function_1829216CA.asm"
+    }
+  ],
+  "runtime_pid": null,
+  "runtime_module_base": null,
+  "limitations": [
+    "Read-only static evidence plus optional scoped ReadProcessMemory.",
+    "RIP LEA candidate scan only; no exhaustive xrefs or decompilation.",
+    "No controlled recall event or functional patch test was performed."
+  ]
+}
