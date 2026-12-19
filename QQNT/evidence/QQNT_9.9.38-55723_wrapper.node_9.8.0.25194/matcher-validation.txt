@@ -1,0 +1,8 @@
+Feature 0: unique match 0x27ed134, length 43 (group, 48 8B 95 ... 0F 87 ... 48 8D 35 ... 6A 5C 5A 48 89 F1)
+Feature 1: unique match 0x27e9c0c, length 55 (c2c, 48 8B 85 ... 48 3B 85 ... 0F 84 ... 6A 06 5A FF 90 28 01 00 00 84 C0 0F 84 ...)
+Group branch at file offset 0x27ed14c / VA 0x1827edd4c: 0f 87 3c 01 00 00 (ja 0x1827ede8e) -> 90 90 90 90 90 90 (6x nop)
+C2C branch at file offset 0x27e9c1a / VA 0x1827ea81a: 0f 84 e1 00 00 00 (je 0x1827ea901) -> 90 e9 e1 00 00 00 (nop; jmp 0x1827ea901)
+Original SHA256: 58677b337612f16905b8467e0e810976a0e4e82cfb58ebabe40f9b5b93abe30f
+Candidate SHA256: 531defc453a5504330a7b4e651dc89c92dcbe0b0e12dc9c117f7f5771d39d45c
+PASS: wildcard features each match exactly once, two blocks, eight changed bytes, patched bytes decode as expected; target file not written
+Method: Python (pefile + capstone) on Linux; the C# project matcher was not run on this machine.
